@@ -2,3 +2,7 @@ public/images/rooms/
   lake-room.jpg
   premium-room.jpg
   villa.jpg
+
+
+
+  

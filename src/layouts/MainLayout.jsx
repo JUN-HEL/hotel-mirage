@@ -2,6 +2,7 @@ import { Outlet } from "react-router-dom";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import StickyCTA from "../components/StickyCTA";
+import WhatsAppFloat from "../components/WhatsAppFloat";
 
 export default function MainLayout() {
     return (
@@ -12,6 +13,7 @@ export default function MainLayout() {
             </main>
             <Footer />
             <StickyCTA />
+            <WhatsAppFloat />
         </div>
     );
 }

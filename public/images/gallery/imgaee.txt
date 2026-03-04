@@ -1,0 +1,10 @@
+public/images/gallery/
+  pool-1.jpg
+  lake-1.jpg
+  sunset-1.jpg
+  room-1.jpg
+  dining-1.jpg
+  property-1.jpg
+  pool-2.jpg
+  lake-2.jpg
+  sunset-2.jpg
